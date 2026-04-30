@@ -1,0 +1,28 @@
+[
+    {
+        "type": "palladium:lightning",
+        "body_part": "right_arm",
+        "segments": 3,
+        "frequency": 2,
+        "spread": 5,
+        "glow_color": "#98fb98",
+        "core_color": "#3eb489",
+        "rainbow": false,
+        "glow_opacity": 1,
+        "core_opacity": 1,
+        "bloom": 1,
+        "size": 1,
+        "normal_transparency": false,
+        "rotation": 0,
+        "rotation_speed": 0,
+        "visibility": {
+            "first_person": true,
+            "third_person": true
+        },
+        "offset": [
+            -1,
+            -10,
+            0
+        ]
+    }
+]

@@ -5,25 +5,63 @@
     "icon": "minecraft:lightning_rod",
     "gui_display_type": "tree",
     "abilities": {
-        "test_dummy": {
-            "type": "palladium:dummy",
-            "icon": "minecraft:spruce_door",
-            "title": "Test",
-            "bar_color": "red",
-            "hidden": false,
-            "hidden_in_bar": false,
-            "list_index": -1,
-            "gui_position": "null",
-            "description": "This is a test of the abilitiyes!",
+        "elctro_laser": {
+            "type": "palladium:energy_beam",
+            "icon": "minecraft:lightning_rod",
+            "title": "Electro Laser",
+            "bar_color": "light_gray",
+            "list_index": 0,
+            "gui_position": [0, 0],
+            "description": "Shoot a beam of energy",
+            "energy_beam": "team_benz:electro_laser",
+            "damage": 7,
+            "max_distance": 15,
+            "speed": 0.9,
+            "set_on_fire_seconds": 0,
+            "cause_fire": false,
+            "smelt_blocks": false,
+            "commands_on_block_hit": [],
+            "commands_on_entity_hit": [
+                "/execute positioned ~ ~ ~ run effect give @e[limit=1,distance=..2] minecraft:glowing 2 0 true"
+            ],
             "conditions": {
                 "enabling": [
-                                        {
-                                            "type": "palladium:action",
-                                            "cooldown": 0,
-                                            "key_type": "key_bind",
-                                            "needs_empty_hand": false,
-                                            "allow_scrolling_when_crouching": true
-                                        }
+                    {
+                        "type": "palladium:held",
+                        "cooldown": 0,
+                        "key_type": "key_bind",
+                        "needs_empty_hand": false
+                    }
+],
+                "unlocking": []
+            }
+        },
+        "dual_electro_blast": {
+            "type": "palladium:energy_beam",
+            "icon": "minecraft:blaze_rod",
+            "title": "Dual Electro Blast",
+            "bar_color": "light_gray",
+            "list_index": 2,
+            "gui_position": [0, 1],
+            "description": "Shoot 2 beams out of your hands",
+            "energy_beam": "team_benz:dual_electro_blast",
+            "damage_type": "null",
+            "damage": 10,
+            "max_distance": 30,
+            "speed": 0.5,
+            "set_on_fire_seconds": 0,
+            "cause_fire": false,
+            "smelt_blocks": false,
+            "commands_on_block_hit": [],
+            "commands_on_entity_hit": [],
+            "conditions": {
+                "enabling": [
+                    {
+                        "type": "palladium:held",
+                        "cooldown": 0,
+                        "key_type": "key_bind",
+                        "needs_empty_hand": false
+                    }
                 ],
                 "unlocking": []
             }
