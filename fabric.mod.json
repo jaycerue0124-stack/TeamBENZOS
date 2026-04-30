@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Truly_Nice"
+    ],
+    "environment": "*",
+    "id": "team_benz",
+    "version": "1.0.0",
+    "name": "Team B.E.N.Z.O.S.",
+    "description": "A team of the three best heroes",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

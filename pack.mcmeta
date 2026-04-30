@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "team_benz",
+        "pack_format": 15,
+        "description": "A team of the three best heroes",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

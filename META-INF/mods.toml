@@ -1,0 +1,21 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="team_benz"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Team B.E.N.Z.O.S."
+description='''
+A team of the three best heroes
+'''
+
+[[dependencies.team_benz]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.5.5,)"
+ordering = "NONE"
+side = "BOTH"
